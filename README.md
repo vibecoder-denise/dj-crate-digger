@@ -2,6 +2,8 @@
 
 **Music Library Manager & Set Builder for DJs**
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-blue)](https://dj-crate-digger.vercel.app)
+
 A web app for organizing DJ track libraries, building harmonic sets using Camelot Wheel, and exporting ready-to-play tracklists.
 
 ## ✨ Features
@@ -17,6 +19,8 @@ A web app for organizing DJ track libraries, building harmonic sets using Camelo
 
 ## 🚀 Quick Start
 
+### Онлайн
+Открой [dj-crate-digger.vercel.app](https://dj-crate-digger.vercel.app) — ничего устанавливать не нужно.
 1. Click **"Load Demo Library"** to try with 30 sample techno tracks
 2. Or **"Import NML"** to load your Traktor collection
 3. Switch to **Set Builder** tab and drag tracks into zones
