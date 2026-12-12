@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NML VERSION="19">
+  <COLLECTION ENTRIES="5">
+    <ENTRY TITLE="Test Track 1" ARTIST="Test Artist 1" GENRE="Techno" RATING="5">
+      <LOCATION VOLUME="HD" DIR=":Music:" FILE="test1.mp3" TYPE="0"/>
+      <TEMPO BPM="126.5" BPM_QUALITY="1.0"/>
+      <MUSICAL_KEY VALUE="16"/>
+      <INFO GENRE="Techno" RANKING="100" RATING="5"/>
+    </ENTRY>
+    <ENTRY TITLE="Test Track 2" ARTIST="Test Artist 2" GENRE="House" RATING="3">
+      <LOCATION VOLUME="HD" DIR=":Music:" FILE="test2.mp3" TYPE="0"/>
+      <TEMPO BPM="124.0" BPM_QUALITY="1.0"/>
+      <MUSICAL_KEY VALUE="4"/>
+      <INFO GENRE="House" RANKING="60" RATING="3"/>
+    </ENTRY>
+    <ENTRY TITLE="Test Track 3" ARTIST="Test Artist 3" GENRE="Tech House" RATING="4">
+      <LOCATION VOLUME="HD" DIR=":Music:" FILE="test3.mp3" TYPE="0"/>
+      <TEMPO BPM="128.0" BPM_QUALITY="1.0"/>
+      <MUSICAL_KEY VALUE="14"/>
+      <INFO GENRE="Tech House" RANKING="80" RATING="4"/>
+    </ENTRY>
+    <ENTRY TITLE="Test Track 4" ARTIST="Test Artist 4" GENRE="Minimal" RATING="2">
+      <LOCATION VOLUME="HD" DIR=":Music:" FILE="test4.mp3" TYPE="0"/>
+      <TEMPO BPM="122.5" BPM_QUALITY="1.0"/>
+      <MUSICAL_KEY VALUE="17"/>
+      <INFO GENRE="Minimal" RANKING="40" RATING="2"/>
+    </ENTRY>
+    <ENTRY TITLE="Test Track 5" ARTIST="Test Artist 5" GENRE="Melodic Techno" RATING="5">
+      <LOCATION VOLUME="HD" DIR=":Music:" FILE="test5.mp3" TYPE="0"/>
+      <MUSICAL_KEY VALUE="20"/>
+      <INFO GENRE="Melodic Techno" RANKING="100" RATING="5"/>
+    </ENTRY>
+  </COLLECTION>
+</NML>
