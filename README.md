@@ -50,6 +50,16 @@ Compatible keys for smooth transitions:
 - Relative major/minor (8A ↔ 8B)
 - ±1 energy (8A → 7A or 9A)
 
+## 📸 Скриншоты
+
+### Десктоп
+![Desktop](docs/desktop.png)
+
+### Мобильный
+![Mobile](docs/mobile.png)
+
+### Рекомендации
+![Recommendations](docs/recommendations.png)
 ## 🚧 Development
 
 ```bash
