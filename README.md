@@ -60,22 +60,6 @@ Compatible keys for smooth transitions:
 
 ### Рекомендации
 ![Recommendations](docs/recommendations.png)
-## 🚧 Development
-
-```bash
-npm install
-npm run dev      # start dev server
-npm run build    # production build
-npm run preview  # preview the build
-```
-
-## 📄 License
-
-MIT
-
-## 🤝 Contributing
-
-Issues and PRs welcome!
 
 ## 🤖 Как создавался проект
 
@@ -97,5 +81,22 @@ Issues and PRs welcome!
 
 - [ ] Python-бэкенд + librosa (полный аудио-анализ BPM/Key/Energy)
 - [ ] Supabase — синхронизация между устройствами
+
+## 🚧 Development
+
+```bash
+npm install
+npm run dev      # start dev server
+npm run build    # production build
+npm run preview  # preview the build
+```
+
+## 📄 License
+
+MIT
+
+## 🤝 Contributing
+
+Issues and PRs welcome!
 - [ ] Экспорт в Rekordbox XML (для CDJ-флешек)
 - [ ] Beatport API — обогащение метаданных
