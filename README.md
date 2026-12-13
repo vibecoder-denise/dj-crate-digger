@@ -81,6 +81,8 @@ Compatible keys for smooth transitions:
 
 - [ ] Python-бэкенд + librosa (полный аудио-анализ BPM/Key/Energy)
 - [ ] Supabase — синхронизация между устройствами
+- [ ] Экспорт в Rekordbox XML (для CDJ-флешек)
+- [ ] Beatport API — обогащение метаданных
 
 ## 🚧 Development
 
@@ -98,5 +100,3 @@ MIT
 ## 🤝 Contributing
 
 Issues and PRs welcome!
-- [ ] Экспорт в Rekordbox XML (для CDJ-флешек)
-- [ ] Beatport API — обогащение метаданных
